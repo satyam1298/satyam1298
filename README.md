@@ -1,66 +1,107 @@
-<h1 align="center">Hi, I'm Satyam Narayan 👋</h1>
-
 <p align="center">
-  <strong>Full-Stack Development · Applied AI · Cybersecurity</strong><br>
-  B.Tech in Computer Science and Engineering | IIIT Kottayam
+  <img src="./assets/profile-banner.svg" alt="Satyam Narayan — Build. Think. Secure. | Full-stack development, Applied AI and Cybersecurity | IIIT Kottayam" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/satyam_narayan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:satyamnarayan14@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://www.leetcode.com/lakshyajee034"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white"></a>
-  <a href="https://codeforces.com/profile/satyamnarayan0506"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=flat-square&logo=codeforces&logoColor=white"></a>
+  <a href="https://linkedin.com/in/satyam_narayan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:satyamnarayan14@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-25334A?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://www.leetcode.com/lakshyajee034"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Practice-E5A535?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white"></a>
 </p>
 
-## About Me
+## `~` A little about me
 
-I'm a final-year CSE student specializing in cybersecurity, interested in building reliable full-stack applications and AI-powered developer tools.
+I'm a final-year CSE student at **IIIT Kottayam**, specializing in cybersecurity. I like turning messy problems into useful software — especially when the solution sits at the intersection of AI, web engineering and secure systems.
 
-- Building applications with React, TypeScript, Node.js, Express and Python.
-- Exploring LLM integration, agentic workflows, retrieval-augmented generation (RAG), and applied machine learning.
-- Interested in secure software engineering, distributed systems and cryptography.
-- Practicing data structures, algorithms and problem-solving with C++.
+```ts
+const satyam = {
+  builds: ["Full-stack apps", "AI developer tools", "Backend systems"],
+  explores: ["Agentic AI", "RAG", "Distributed systems", "Cryptography"],
+  practices: "Data structures & algorithms in C++",
+  enjoys: "Taking an idea from architecture to working software"
+};
+```
 
-## Featured Projects
+## 🛠️ Projects in the studio
 
-| Project | What it does | Technology & links |
-| :--- | :--- | :--- |
-| **ArchLoom** | AI-assisted product and system architecture workspace with interactive diagrams, Kanban planning, streaming AI feedback and version snapshots. | React, TypeScript, Express, SQLite, Gemini, SSE · [Code](https://github.com/satyam1298/Archloom) · [Demo](https://archloom.onrender.com/) |
-| **CodeParakh** | Hybrid static and AI code review workbench that identifies syntax issues, bugs and security risks, explains code and produces suggested fixes with diffs. | React, TypeScript, Express, Gemini · [Code](https://github.com/satyam1298/codeparakh) · [Demo](https://codeparakh.onrender.com) |
-| **LogiResolve AI** | Logistics support prototype combining ticket classification, RAG, simulated tool actions and ML-based escalation prediction. | Python, FastAPI, Streamlit, scikit-learn, TF-IDF · [Code](https://github.com/satyam1298/logiresolve-ai) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ ArchLoom</h3>
+      <strong>From an idea to an architecture.</strong>
+      <p>An AI workspace for product blueprints, interactive system graphs, Kanban roadmaps and streaming copilot feedback, with version snapshots.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>SQLite</code> <code>Gemini</code> <code>SSE</code></p>
+      <a href="https://github.com/satyam1298/Archloom"><img src="https://img.shields.io/badge/Source-1F2937?style=flat-square&amp;logo=github" alt="ArchLoom source"></a>
+      <a href="https://archloom.onrender.com/"><img src="https://img.shields.io/badge/Try%20live-167D67?style=flat-square" alt="Try ArchLoom live"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌘ CodeParakh</h3>
+      <strong>Make code review a conversation.</strong>
+      <p>A hybrid code-review workbench that combines static analysis with AI to diagnose issues, explain code and suggest fixes through visual diffs.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Gemini</code></p>
+      <a href="https://github.com/satyam1298/codeparakh"><img src="https://img.shields.io/badge/Source-1F2937?style=flat-square&amp;logo=github" alt="CodeParakh source"></a>
+      <a href="https://codeparakh.onrender.com"><img src="https://img.shields.io/badge/Try%20live-167D67?style=flat-square" alt="Try CodeParakh live"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>↳ LogiResolve AI</h3>
+      <strong>From reactive support to predictive resolution.</strong>
+      <p>A logistics AI prototype bringing together ticket classification, RAG over domain knowledge, simulated tool actions and machine-learning-based escalation prediction.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Streamlit</code> <code>scikit-learn</code> <code>TF-IDF</code></p>
+      <a href="https://github.com/satyam1298/logiresolve-ai"><img src="https://img.shields.io/badge/Explore%20repo-1F2937?style=flat-square&amp;logo=github" alt="LogiResolve AI repository"></a>
+    </td>
+  </tr>
+</table>
 
-> Live demo links are provided by the project repositories; free-tier hosting may take a moment to start.
+<sub>Live demos may take a moment to start on free-tier hosting.</sub>
 
-### Collaborative & Academic Work
+<details>
+  <summary><strong>🧩 Collaborative &amp; academic projects</strong></summary>
 
-| Repository | Focus |
-| :--- | :--- |
-| [DailyDelight](https://github.com/satyam1298/DailyDelight) | Collaborative social media platform for positive content and community interaction. |
-| [LeaveUs](https://github.com/satyam1298/LeaveUs) | Academic leave management system and approval workflows. |
-| [Flexible BFT](https://github.com/satyam1298/flexible_bft) | Academic exploration of Byzantine fault tolerance and distributed consensus. |
+  - [**DailyDelight**](https://github.com/satyam1298/DailyDelight) — Social platform for positive content and community interaction.
+  - [**LeaveUs**](https://github.com/satyam1298/LeaveUs) — Academic leave management and approval workflows.
+  - [**Flexible BFT**](https://github.com/satyam1298/flexible_bft) — Byzantine fault tolerance and distributed consensus.
 
-These collaborative and academic repositories are forks; attribution and project history are available in their respective repositories.
+  These are forked collaborative or academic repositories; project history and attribution are available in each repository.
 
-## Technical Skills
+</details>
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | C++, Python, JavaScript, TypeScript, SQL |
-| Frontend | React, Vite, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, Express, FastAPI, REST APIs, Server-Sent Events |
-| Databases | MongoDB, MySQL, SQLite |
-| AI & ML | LLM APIs, Google Gemini, RAG, agentic workflows, scikit-learn, TF-IDF |
-| Tools | Git, GitHub, Docker, Linux |
-| Foundations | Data Structures & Algorithms, OOP, DBMS, Networks, Cybersecurity |
+## ⚡ My toolkit
 
-## Coding & GitHub
+**Core languages**
 
-- [Explore my repositories](https://github.com/satyam1298?tab=repositories)
-- [GitHub activity and contributions](https://github.com/satyam1298)
-- [LeetCode](https://www.leetcode.com/lakshyajee034) · [Codeforces](https://codeforces.com/profile/satyamnarayan0506) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/lakshyaig4p/)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-25334A?style=for-the-badge&logoColor=white)
 
-## Let's Connect
+**Web and backend**
 
-I'm interested in software engineering opportunities involving full-stack development, AI applications and secure systems.
+`React` · `Vite` · `Tailwind CSS` · `HTML/CSS` · `Node.js` · `Express` · `FastAPI` · `REST APIs` · `SSE`
 
-[LinkedIn](https://linkedin.com/in/satyam_narayan) · [Email](mailto:satyamnarayan14@gmail.com)
+**Intelligence layer**
+
+`Gemini API` · `LLM integration` · `RAG` · `Agentic workflows` · `scikit-learn` · `TF-IDF`
+
+**Data and infrastructure**
+
+`MongoDB` · `MySQL` · `SQLite` · `Docker` · `Linux` · `Git` · `GitHub`
+
+**Computer science fundamentals**
+
+`DSA` · `OOP` · `DBMS` · `Computer networks` · `Cybersecurity` · `Distributed systems`
+
+## 🧠 Beyond the code
+
+I enjoy solving algorithmic problems, understanding how systems fail, and exploring the security implications of software design.
+
+[LeetCode](https://www.leetcode.com/lakshyajee034) · [Codeforces](https://codeforces.com/profile/satyamnarayan0506) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/lakshyaig4p/) · [GitHub contributions](https://github.com/satyam1298)
+
+---
+
+<p align="center">
+  <strong>Always curious. Always building.</strong><br>
+  Interested in software engineering roles in full-stack, AI and secure systems.<br><br>
+  <a href="https://github.com/satyam1298?tab=repositories">Explore all repositories</a> · <a href="https://linkedin.com/in/satyam_narayan">Connect on LinkedIn</a> · <a href="mailto:satyamnarayan14@gmail.com">Get in touch</a>
+</p>
