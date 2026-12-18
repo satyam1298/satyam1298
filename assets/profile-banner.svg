@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">Satyam Narayan — Build. Think. Secure.</title>
+  <desc id="desc">Developer portfolio banner with a dark indigo background and a connected system diagram representing software engineering, AI, and cybersecurity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182c"/><stop offset="1" stop-color="#151127"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#66e3c4"/><stop offset="1" stop-color="#a9a6ff"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#34445c" stroke-opacity=".24" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#564ac6" stop-opacity=".33"/><stop offset="1" stop-color="#564ac6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="318" rx="26" fill="url(#bg)" stroke="#526179" stroke-opacity=".7" stroke-width="2"/>
+  <rect x="2" y="2" width="996" height="316" rx="25" fill="url(#grid)"/>
+  <ellipse cx="823" cy="157" rx="176" ry="150" fill="url(#glow)"/>
+  <path d="M32 54H968" stroke="#42516c" stroke-opacity=".65"/>
+  <circle cx="36" cy="29" r="5" fill="#fb7185"/><circle cx="54" cy="29" r="5" fill="#fbbf24"/><circle cx="72" cy="29" r="5" fill="#6ee7b7"/>
+  <text x="101" y="34" font-family="monospace" font-size="13" fill="#a4b4cc">~/satyam1298</text>
+  <text x="957" y="34" text-anchor="end" font-family="monospace" font-size="12" fill="#a4b4cc">developer profile</text>
+  <text x="45" y="99" font-family="monospace" font-size="16" font-weight="700" fill="#66e3c4">$ whoami</text>
+  <text x="43" y="158" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Satyam Narayan</text>
+  <text x="45" y="203" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Build. Think. Secure.</text>
+  <text x="46" y="238" fill="#c1cce0" font-family="Arial, Helvetica, sans-serif" font-size="17">Full-stack development · Applied AI · Cybersecurity</text>
+  <rect x="46" y="264" width="7" height="7" rx="2" fill="#66e3c4"/>
+  <text x="64" y="274" font-family="monospace" font-size="13" fill="#9cacc7">CSE @ IIIT Kottayam</text>
+  <!-- A small connected architecture graph -->
+  <g fill="none" stroke="#7183b5" stroke-width="1.5" stroke-dasharray="5 6">
+    <path d="M775 108L727 161M775 108L872 161M727 161L799 232M872 161L799 232"/>
+  </g>
+  <g font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="723" y="76" width="104" height="43" rx="9" fill="#172b38" stroke="#66e3c4"/>
+    <text x="775" y="102" fill="#76efd1">&lt;/&gt; Code</text>
+    <rect x="674" y="142" width="108" height="43" rx="9" fill="#222348" stroke="#a9a6ff"/>
+    <text x="728" y="168" fill="#c1bfff">AI / ML</text>
+    <rect x="817" y="142" width="110" height="43" rx="9" fill="#26223d" stroke="#e7a9ee"/>
+    <text x="872" y="168" fill="#edbcf2">Security</text>
+    <rect x="745" y="212" width="108" height="43" rx="9" fill="#172b38" stroke="#66e3c4"/>
+    <text x="799" y="238" fill="#76efd1">Systems</text>
+  </g>
+</svg>
